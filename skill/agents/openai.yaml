@@ -1,0 +1,4 @@
+interface:
+  display_name: "Product-Grade 3D Modeling Library"
+  short_description: "Design, inspect, repair, and package product or digital 3D models"
+  default_prompt: "Use $product-grade-3d-modeling to take this explicit 3D-modeling request through the appropriate CAD, manufacturing, organic, game/VFX, drawing, validation, repair, independent reopen, and packaging route."

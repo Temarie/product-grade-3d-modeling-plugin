@@ -1,0 +1,157 @@
+{
+  "schema_version": 1,
+  "project_name": "replace-with-ascii-project-name",
+  "revision": "R1",
+  "units": "millimeter",
+  "design_intent": {
+    "product_summary": "",
+    "primary_user": "",
+    "manufacturing_process": "FDM",
+    "material": "PLA",
+    "appearance_requirements": [],
+    "functional_requirements": [],
+    "physical_test_requirements": [
+      {
+        "id": "FIT-001",
+        "unit": "newton",
+        "minimum": 1.0,
+        "maximum": 20.0,
+        "minimum_cycles": 10
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "id": "E-001",
+      "type": "measurement",
+      "source": "caliper-or-official-drawing",
+      "claim": "Replace with measured or manufacturer dimension",
+      "value_mm": 0.0,
+      "confidence": "measured",
+      "source_revision": "",
+      "image_or_document": ""
+    }
+  ],
+  "critical_dimensions": [
+    {
+      "id": "D-001",
+      "description": "Replace with interface or fit dimension",
+      "nominal_mm": 0.0,
+      "tolerance_plus_mm": 0.2,
+      "tolerance_minus_mm": 0.2,
+      "verification_method": "caliper",
+      "evidence_ids": [
+        "E-001"
+      ]
+    }
+  ],
+  "interfaces": [
+    {
+      "id": "I-001",
+      "description": "Replace with mating part, connector, button, screen, or fastener",
+      "assembly_direction": "",
+      "service_access": "",
+      "cable_bend_space_mm": 0.0,
+      "clearance_mm": 0.0
+    }
+  ],
+  "required_files": [
+    "PRINT_NOTES.txt",
+    "drawings/assembly-drawing.pdf",
+    "preview/isometric.png"
+  ],
+  "parts": [
+    {
+      "path": "stl/part-name.stl",
+      "role": "printable",
+      "quantity": 1,
+      "expected_components": 1,
+      "expected_dimensions_mm": [
+        10.0,
+        10.0,
+        10.0
+      ],
+      "dimension_tolerance_mm": 0.2,
+      "minimum_independent_readers": 2
+    },
+    {
+      "path": "3mf/project.3mf",
+      "role": "print-project",
+      "quantity": 1,
+      "expected_objects": 1,
+      "expected_build_items": 1,
+      "minimum_resource_count": 0,
+      "expected_dimensions_mm": [
+        10.0,
+        10.0,
+        10.0
+      ],
+      "dimension_tolerance_mm": 0.2,
+      "minimum_independent_readers": 2
+    }
+  ],
+  "assembly": {
+    "applicable": true,
+    "sequence": [],
+    "tools": [],
+    "fasteners": [],
+    "adhesives": [],
+    "serviceable_parts": []
+  },
+  "digital_validation": {
+    "reviews": {
+      "requirements": "validation/review-requirements.json",
+      "master_model": "validation/review-master-model.json",
+      "assembly": "validation/review-assembly.json",
+      "dfm": "validation/review-dfm.json",
+      "drawings": "validation/review-drawings.json",
+      "visual": "validation/review-visual.json"
+    },
+    "source_rebuilds": [
+      {
+        "mode": "openscad",
+        "source": "source/model.scad",
+        "released_output": "stl/part-name.stl",
+        "definitions": [
+          "part=\"part-name\""
+        ]
+      },
+      {
+        "mode": "blender",
+        "source": "source/model.blend",
+        "released_output": "stl/organic-shell.stl",
+        "dimension_tolerance_mm": 0.05
+      },
+      {
+        "mode": "freecad",
+        "source": "source/model.FCStd",
+        "released_output": "step/mechanical-core.step",
+        "dimension_tolerance_mm": 0.01
+      }
+    ],
+    "slice_jobs": [
+      {
+        "model": "3mf/project.3mf",
+        "profile": "profiles/printer-profile.ini",
+        "allowed_warnings": []
+      }
+    ]
+  },
+  "physical_validation": {
+    "status": "not_run",
+    "revision": "R1",
+    "test_coupon": "",
+    "printer": "",
+    "material": "",
+    "manufacturing_process": "",
+    "result_notes": "",
+    "tested_at": "",
+    "inspector": "",
+    "evidence_path": "",
+    "evidence_sha256": "",
+    "attestation_path": "",
+    "attestation_signature_path": "",
+    "measurements": [],
+    "functional_tests": []
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "project_name": "replace-with-project-name",
+  "revision": "R1",
+  "gate": "requirements",
+  "status": "passed",
+  "reviewer": "replace-with-reviewer",
+  "reviewed_at": "2026-01-01T00:00:00Z",
+  "artifacts": [
+    {
+      "path": "project-spec.json",
+      "sha256": "replace-with-current-file-sha256"
+    }
+  ],
+  "checks": {
+    "evidence_resolved": false,
+    "units_confirmed": false,
+    "critical_dimensions_confirmed": false,
+    "interfaces_confirmed": false,
+    "editable_source_opened": false,
+    "source_rebuilt": false,
+    "export_scope_confirmed": false,
+    "sequence_complete": false,
+    "insertion_paths_checked": false,
+    "service_access_checked": false,
+    "process_constraints_checked": false,
+    "minimum_features_checked": false,
+    "manufacturing_orientation_checked": false,
+    "dimensions_present": false,
+    "tolerances_present": false,
+    "revision_present": false,
+    "material_finish_present": false,
+    "orthographic_views_present": false,
+    "reference_comparison_complete": false,
+    "openings_and_seams_checked": false
+  },
+  "findings": [],
+  "notes": ""
+}

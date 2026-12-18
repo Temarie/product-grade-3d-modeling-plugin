@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Product-grade 3D modeling",
+    "description": "Adds the product-grade-3d-modeling skill: a route-aware workflow for printable parts, CAD, mesh audits, repair, engineering drawings, and signed release packages, with bundled validation scripts and templates. Ask for 3D modeling, CAD, mesh repair, or model validation; the skill loads on demand and runs its Python scripts with the workspace Python."
+  }
+}

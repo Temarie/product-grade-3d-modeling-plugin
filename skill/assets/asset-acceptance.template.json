@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "asset_name": "",
+  "revision": "R1",
+  "target": "game|vfx|architectural-visualization|render",
+  "units": "millimeter",
+  "coordinate_system": "",
+  "geometry": {
+    "file": "",
+    "sha256": "",
+    "triangle_budget": 0,
+    "manifold_required": false,
+    "normals_checked": false,
+    "degenerate_faces_checked": false
+  },
+  "appearance": {
+    "reference_comparison_complete": false,
+    "uvs_checked": false,
+    "materials_checked": false,
+    "textures_checked": false
+  },
+  "runtime": {
+    "target_import_checked": false,
+    "rig_checked": false,
+    "animation_checked": false,
+    "lods_checked": false
+  },
+  "independent_reopen": {
+    "readers": [],
+    "passed": false
+  },
+  "reviewer": "",
+  "reviewed_at": "",
+  "status": "blocked"
+}

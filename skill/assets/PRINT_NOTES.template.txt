@@ -1,0 +1,39 @@
+PROJECT:
+UNITS: millimeters
+REVISION:
+
+PROCESS:
+MATERIAL:
+COLOR:
+SURFACE FINISH:
+NOZZLE / LAYER HEIGHT:
+INFILL / WALLS:
+SUPPORT POLICY:
+PRINT ORIENTATION:
+
+CRITICAL:
+- Do not scale, mirror, merge, or repair without written approval.
+- Preserve all openings, holes, and separate components.
+- Confirm overall dimensions before printing.
+- Confirm quantity and color for every part.
+- Produce a first article or fit coupon before the full run when interfaces are critical.
+
+FIT AND TOLERANCE:
+- Critical dimension IDs:
+- Intended clearance/interference:
+- Mating hardware:
+
+DELIVERY:
+- Source file:
+- STEP master:
+- 3MF print project:
+- STL compatibility files:
+- Assembly drawing:
+- Inspection renders:
+- Validation report:
+- SHA-256 manifest:
+
+APPROVAL:
+- Digital validation status:
+- Physical first-article status:
+- Approved revision:

@@ -1,0 +1,4 @@
+- insert:
+    - id: product-grade-3d-modeling
+      name: '@local/product-grade-3d-modeling'
+      config: {}
